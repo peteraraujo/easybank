@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Support - EasyBank</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="images/logo.svg" rel="icon" type="image/svg+xml">
+</head>
+<body>
+<header class="top-header">
+    <div class="logo-container">
+        <h1 class="logo-text"><a href="index.html">EasyBank</a></h1>
+    </div>
+    <button class="hamburger" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+    <nav class="main-nav">
+        <ul class="nav-links">
+            <li><a href="index.html">Dashboard</a></li>
+            <li class="dropdown">
+                <a class="dropdown-toggle">Accounts &#9662;</a>
+                <ul class="dropdown-menu">
+                    <li><a href="account-details.html">Checking & Savings</a></li>
+                    <li><a href="business-accounts.html">Business Accounts</a></li>
+                    <li><a href="statements.html">Statements</a></li>
+                </ul>
+            </li>
+            <li><a href="transfers.html">Transfers</a></li>
+            <li><a href="bill-payments.html">Pay Bills</a></li>
+            <li><a href="profile-settings.html">Profile</a></li>
+            <li><a href="login.html" class="btn-logout">Logout</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="dashboard-container">
+    <div class="back-navigation">
+        <a href="index.html" class="auth-link font-bold">&larr; Back to Dashboard</a>
+    </div>
+    <div class="page-header">
+        <h2>Customer Support</h2>
+        <p class="current-balance">We're here to help. Chat with our virtual assistant or send us an email query.</p>
+    </div>
+
+    <div class="support-layout">
+        <section class="card filter-card">
+            <div class="history-header">
+                <h3>Live Chatbot</h3>
+            </div>
+            <div class="chat-container">
+                <div class="chat-messages">
+                    <div class="chat-message bot-message">
+                        Hi Peter! I'm EasyBot, your virtual assistant. How can I help you with your banking today?
+                    </div>
+                    <div class="chat-message user-message">
+                        I need help finding my routing number.
+                    </div>
+                    <div class="chat-message bot-message">
+                        I can help with that! You can find your routing number on the <strong>Account Details</strong> page, right under your account name. <br><br>Would you like me to take you there?
+                    </div>
+
+                </div>
+                <div class="chat-input-area">
+                    <input type="text" class="chat-input" placeholder="Type your message...">
+                    <button class="btn-primary" onclick="return false">Send</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="card filter-card">
+            <div class="history-header">
+                <h3>Send an Email Query</h3>
+            </div>
+            <form class="transfer-form" onsubmit="return false;">
+                <div class="form-group full-width">
+                    <label for="queryTopic">Topic</label>
+                    <select id="queryTopic" class="filter-input" required>
+                        <option value="" disabled selected>Select a topic</option>
+                        <option value="account">Account Access / Password</option>
+                        <option value="transfer">Transfers & Payments</option>
+                        <option value="fraud">Report Suspicious Activity</option>
+                        <option value="other">Other Inquiry</option>
+                    </select>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="querySubject">Subject</label>
+                    <input type="text" id="querySubject" class="filter-input" placeholder="Brief summary of your issue" required>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="queryMessage">Message</label>
+                    <textarea id="queryMessage" class="support-textarea" placeholder="Please provide as much detail as possible..." required></textarea>
+                </div>
+
+                <div class="filter-actions full-width">
+                    <button type="submit" class="btn-primary" onclick="return false">Submit Query</button>
+                </div>
+            </form>
+        </section>
+    </div>
+</main>
+
+<footer class="main-footer">
+    <div class="footer-content">
+        <div class="footer-left">
+            <div class="logo-container">
+                <h1 class="logo-text"><a href="index.html">EasyBank</a></h1>
+            </div>
+            <p class="footer-copyright">&copy; 2026 EasyBank. All rights reserved.</p>
+        </div>
+        <nav class="footer-nav">
+            <ul class="footer-links">
+                <li><a href="index.html">Dashboard</a></li>
+                <li><a href="account-details.html">Accounts</a></li>
+                <li><a href="transfers.html">Transfers</a></li>
+                <li><a href="bill-payments.html">Pay Bills</a></li>
+                <li><a href="profile-settings.html">Profile</a></li>
+                <li><a href="customer-support.html">Support</a></li>
+            </ul>
+        </nav>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

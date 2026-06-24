@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transfer Funds - EasyBank</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="images/logo.svg" rel="icon" type="image/svg+xml">
+</head>
+<body>
+<header class="top-header">
+    <div class="logo-container">
+        <h1 class="logo-text"><a href="index.html">EasyBank</a></h1>
+    </div>
+    <button class="hamburger" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+    <nav class="main-nav">
+        <ul class="nav-links">
+            <li><a href="index.html">Dashboard</a></li>
+            <li class="dropdown">
+                <a class="dropdown-toggle">Accounts &#9662;</a>
+                <ul class="dropdown-menu">
+                    <li><a href="account-details.html">Checking & Savings</a></li>
+                    <li><a href="business-accounts.html">Business Accounts</a></li>
+                    <li><a href="statements.html">Statements</a></li>
+                </ul>
+            </li>
+            <li><a href="transfers.html" class="active">Transfers</a></li>
+            <li><a href="bill-payments.html">Pay Bills</a></li>
+            <li><a href="profile-settings.html">Profile</a></li>
+            <li><a href="login.html" class="btn-logout">Logout</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="dashboard-container">
+    <div class="back-navigation">
+        <a href="index.html" class="auth-link font-bold">&larr; Back to Dashboard</a>
+    </div>
+    <div class="page-header">
+        <h2>Transfer Funds</h2>
+        <p class="current-balance">Move money between your accounts or send to other EasyBank users.</p>
+    </div>
+
+    <div class="transfer-layout">
+        <section class="card transfer-card">
+            <form class="transfer-form" onsubmit="return false;">
+                <div class="form-group full-width transfer-type-selector">
+                    <label>Transfer Type</label>
+                    <div class="radio-group-horizontal">
+                        <label class="radio-option">
+                            <input type="radio" name="transferType" value="internal" checked>
+                            <span>Between My Accounts</span>
+                        </label>
+                        <label class="radio-option">
+                            <input type="radio" name="transferType" value="external">
+                            <span>To Another User</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="transfer-form-grid">
+                    <div class="form-group">
+                        <label for="fromAccount">From Account</label>
+                        <select id="fromAccount" class="filter-input" required>
+                            <option value="" disabled selected>Select source account</option>
+                            <option value="retail-checking">Retail Checking (•••• 4567) - $4,250.00</option>
+                            <option value="retail-savings">Retail Savings (•••• 8901) - $12,750.50</option>
+                            <option value="business-checking">Business Checking (•••• 2234) - $34,100.25</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="toAccount">To Account / Recipient</label>
+                        <select id="toAccount" class="filter-input" required>
+                            <option value="" disabled selected>Select destination</option>
+                            <option value="retail-savings">Retail Savings (•••• 8901)</option>
+                            <option value="business-checking">Business Checking (•••• 2234)</option>
+                            <option value="add-new">+ Add New Recipient</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="transferAmount">Amount</label>
+                        <div class="amount-input-wrapper">
+                            <span class="currency-symbol">$</span>
+                            <input type="number" id="transferAmount" class="filter-input amount-input" placeholder="0.00" step="0.01" min="0.01" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="transferDate">Date</label>
+                        <input type="date" id="transferDate" class="filter-input" required>
+                    </div>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="transferMemo">Memo (Optional)</label>
+                    <input type="text" id="transferMemo" class="filter-input" placeholder="What is this transfer for?">
+                </div>
+
+                <div class="form-actions-row full-width">
+                    <button type="button" class="btn-secondary" onclick="location.href='index.html'">Cancel</button>
+                    <button type="submit" class="btn-primary" onclick="return false">Review Transfer</button>
+                </div>
+            </form>
+        </section>
+
+        <aside class="side-panel">
+            <div class="card">
+                <h3>Recent Transfers</h3>
+                <div class="side-tx-list">
+                    <div class="side-tx-item">
+                        <div class="side-tx-info">
+                            <h4>To Retail Savings</h4>
+                            <span>Oct 21, 2026</span>
+                        </div>
+                        <span class="tx-amount font-bold">$500.00</span>
+                    </div>
+                    <div class="side-tx-item">
+                        <div class="side-tx-info">
+                            <h4>From Zelle (Michael)</h4>
+                            <span>Oct 15, 2026</span>
+                        </div>
+                        <span class="tx-amount font-bold">$120.00</span>
+                    </div>
+                    <div class="side-tx-item">
+                        <div class="side-tx-info">
+                            <h4>To Business Checking</h4>
+                            <span>Oct 02, 2026</span>
+                        </div>
+                        <span class="tx-amount font-bold">$1,500.00</span>
+                    </div>
+                </div>
+                <button class="btn-text" onclick="location.href='transaction-history.html'">View All Transfers</button>
+            </div>
+        </aside>
+    </div>
+</main>
+
+<footer class="main-footer">
+    <div class="footer-content">
+        <div class="footer-left">
+            <div class="logo-container">
+                <h1 class="logo-text"><a href="index.html">EasyBank</a></h1>
+            </div>
+            <p class="footer-copyright">&copy; 2026 EasyBank. All rights reserved.</p>
+        </div>
+        <nav class="footer-nav">
+            <ul class="footer-links">
+                <li><a href="index.html">Dashboard</a></li>
+                <li><a href="account-details.html">Accounts</a></li>
+                <li><a href="transfers.html">Transfers</a></li>
+                <li><a href="bill-payments.html">Pay Bills</a></li>
+                <li><a href="profile-settings.html">Profile</a></li>
+                <li><a href="customer-support.html">Support</a></li>
+            </ul>
+        </nav>
+    </div>
+</footer>
+
+<button class="support-fab" aria-label="Customer Support" onclick="location.href='customer-support.html'">
+  Chat
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>

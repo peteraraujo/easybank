@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - EasyBank</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="images/logo.svg" rel="icon" type="image/svg+xml">
+</head>
+<body>
+<header class="top-header">
+  <div class="logo-container">
+    <h1 class="logo-text"><a href="index.html">EasyBank</a></h1>
+  </div>
+  <button class="hamburger" aria-label="Menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+  <nav class="main-nav">
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Dashboard</a></li>
+      <li class="dropdown">
+        <a class="dropdown-toggle">Accounts &#9662;</a>
+        <ul class="dropdown-menu">
+          <li><a href="account-details.html">Checking & Savings</a></li>
+          <li><a href="business-accounts.html">Business Accounts</a></li>
+          <li><a href="statements.html">Statements</a></li>
+        </ul>
+      </li>
+      <li><a href="transfers.html">Transfers</a></li>
+      <li><a href="bill-payments.html">Pay Bills</a></li>
+      <li><a href="profile-settings.html">Profile</a></li>
+      <li><a href="login.html" class="btn-logout">Logout</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="dashboard-container">
+  <section class="welcome-section">
+    <div class="welcome-text">
+      <h2>Welcome back, Peter</h2>
+      <p>Last login: Today at 10:14 AM</p>
+    </div>
+    <div class="quick-actions">
+      <button class="btn-primary" onclick="location.href='transfers.html'">Transfer Funds</button>
+      <button class="btn-secondary" onclick="location.href='bill-payments.html'">Pay a Bill</button>
+    </div>
+  </section>
+
+  <section class="dashboard-grid">
+    <div class="card account-summary">
+      <h3>Account Balances</h3>
+      <div class="account-item">
+        <div class="account-info">
+          <h4>Retail Checking</h4>
+          <p>**** 4567</p>
+        </div>
+        <div class="account-balance">
+          <span>$4,250.00</span>
+        </div>
+      </div>
+      <div class="account-item">
+        <div class="account-info">
+          <h4>Retail Savings</h4>
+          <p>**** 8901</p>
+        </div>
+        <div class="account-balance">
+          <span>$12,750.50</span>
+        </div>
+      </div>
+      <div class="account-item">
+        <div class="account-info">
+          <h4>Business Checking</h4>
+          <p>**** 2234</p>
+        </div>
+        <div class="account-balance">
+          <span>$34,100.25</span>
+        </div>
+      </div>
+      <button class="btn-text" onclick="location.href='account-details.html'">View All Accounts</button>
+    </div>
+
+    <div class="card recent-transactions">
+      <h3>Recent Transactions</h3>
+      <div class="transaction-item">
+        <div class="tx-details">
+          <span class="tx-date">Oct 24</span>
+          <span class="tx-desc">TechWave Solutions - Direct Deposit</span>
+        </div>
+        <span class="tx-amount positive">+$2,400.00</span>
+      </div>
+      <div class="transaction-item">
+        <div class="tx-details">
+          <span class="tx-date">Oct 23</span>
+          <span class="tx-desc">Electric Utility - Bill Pay</span>
+        </div>
+        <span class="tx-amount negative">-$145.20</span>
+      </div>
+      <div class="transaction-item">
+        <div class="tx-details">
+          <span class="tx-date">Oct 21</span>
+          <span class="tx-desc">Internal Transfer to Savings</span>
+        </div>
+        <span class="tx-amount negative">-$500.00</span>
+      </div>
+      <button class="btn-text" onclick="location.href='transaction-history.html'">Search Transaction History</button>
+    </div>
+  </section>
+
+</main>
+
+<footer class="main-footer">
+    <div class="footer-content">
+        <div class="footer-left">
+          <div class="logo-container">
+            <h1 class="logo-text"><a href="index.html">EasyBank</a></h1>
+          </div>
+            <p class="footer-copyright">&copy; 2026 EasyBank. All rights reserved.</p>
+        </div>
+        <nav class="footer-nav">
+            <ul class="footer-links">
+                <li><a href="index.html">Dashboard</a></li>
+                <li><a href="account-details.html">Accounts</a></li>
+                <li><a href="transfers.html">Transfers</a></li>
+                <li><a href="bill-payments.html">Pay Bills</a></li>
+                <li><a href="profile-settings.html">Profile</a></li>
+                <li><a href="customer-support.html">Support</a></li>
+            </ul>
+        </nav>
+    </div>
+</footer>
+
+<button class="support-fab" aria-label="Customer Support" onclick="location.href='customer-support.html'">
+  Chat
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>

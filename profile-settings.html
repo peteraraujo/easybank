@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile & Settings - EasyBank</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="images/logo.svg" rel="icon" type="image/svg+xml">
+</head>
+<body>
+<header class="top-header">
+  <div class="logo-container">
+    <h1 class="logo-text"><a href="index.html">EasyBank</a></h1>
+  </div>
+  <button class="hamburger" aria-label="Menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+  <nav class="main-nav">
+    <ul class="nav-links">
+      <li><a href="index.html">Dashboard</a></li>
+      <li class="dropdown">
+        <a class="dropdown-toggle">Accounts &#9662;</a>
+        <ul class="dropdown-menu">
+          <li><a href="account-details.html">Checking & Savings</a></li>
+          <li><a href="business-accounts.html">Business Accounts</a></li>
+          <li><a href="statements.html">Statements</a></li>
+        </ul>
+      </li>
+      <li><a href="transfers.html">Transfers</a></li>
+      <li><a href="bill-payments.html">Pay Bills</a></li>
+      <li><a href="profile-settings.html" class="active">Profile</a></li>
+      <li><a href="login.html" class="btn-logout">Logout</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="dashboard-container">
+  <div class="back-navigation">
+    <a href="index.html" class="auth-link font-bold">&larr; Back to Dashboard</a>
+  </div>
+  <div class="page-header">
+    <h2>Profile & Settings</h2>
+    <p class="current-balance">Manage your personal information, security credentials, and account preferences.</p>
+  </div>
+
+  <section class="card filter-card">
+    <div class="history-header">
+      <h3>Personal Information</h3>
+    </div>
+    <form onsubmit="return false;">
+      <div class="transfer-form-grid">
+        <div class="form-group">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" class="filter-input" value="Peter Johnson" required>
+        </div>
+
+        <div class="form-group">
+          <label for="emailAddress">Email Address</label>
+          <input type="email" id="emailAddress" class="filter-input" value="peter.johnson@example.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="phoneNumber">Phone Number</label>
+          <input type="text" id="phoneNumber" class="filter-input" value="(555) 123-4567" required>
+        </div>
+
+        <div class="form-group">
+          <label for="mailingAddress">Mailing Address</label>
+          <input type="text" id="mailingAddress" class="filter-input" value="123 TechWave Blvd, Suite 100" required>
+        </div>
+      </div>
+      <div class="filter-actions full-width">
+        <button type="submit" class="btn-primary" onclick="return false">Save Changes</button>
+      </div>
+    </form>
+  </section>
+
+  <section class="card filter-card">
+    <div class="history-header">
+      <h3>Security Settings</h3>
+    </div>
+    <form onsubmit="return false;">
+      <div class="transfer-form-grid">
+        <div class="form-group">
+          <label for="currentPassword">Current Password</label>
+          <input type="password" id="currentPassword" class="filter-input" required>
+        </div>
+
+        <div class="form-group"></div>
+
+        <div class="form-group">
+          <label for="newPassword">New Password</label>
+          <input type="password" id="newPassword" class="filter-input" required>
+        </div>
+
+        <div class="form-group">
+          <label for="confirmNewPassword">Confirm New Password</label>
+          <input type="password" id="confirmNewPassword" class="filter-input" required>
+        </div>
+      </div>
+
+      <div class="form-group-margin">
+        <div class="checkbox-group">
+          <input type="checkbox" id="twoFactor" checked>
+          <label for="twoFactor">Enable Two-Factor Authentication (2FA)</label>
+        </div>
+      </div>
+
+      <div class="filter-actions full-width">
+        <button type="submit" class="btn-primary" onclick="return false">Update Security</button>
+      </div>
+    </form>
+  </section>
+
+  <section class="card filter-card">
+    <div class="history-header">
+      <h3>Notification Preferences</h3>
+    </div>
+    <form onsubmit="return false;">
+      <div class="form-group-margin">
+        <div class="checkbox-group">
+          <input type="checkbox" id="emailAlerts" checked>
+          <label for="emailAlerts">Receive account alerts via Email</label>
+        </div>
+      </div>
+
+      <div class="form-group-margin">
+        <div class="checkbox-group">
+          <input type="checkbox" id="smsAlerts">
+          <label for="smsAlerts">Receive account alerts via SMS Text Message</label>
+        </div>
+      </div>
+
+      <div class="form-group-margin">
+        <div class="checkbox-group">
+          <input type="checkbox" id="marketingEmails">
+          <label for="marketingEmails">Receive promotional offers and EasyBank news</label>
+        </div>
+      </div>
+
+      <div class="filter-actions full-width">
+        <button type="submit" class="btn-primary" onclick="return false">Save Preferences</button>
+      </div>
+    </form>
+  </section>
+</main>
+
+<footer class="main-footer">
+  <div class="footer-content">
+    <div class="footer-left">
+      <div class="logo-container">
+        <h1 class="logo-text"><a href="index.html">EasyBank</a></h1>
+      </div>
+      <p class="footer-copyright">&copy; 2026 EasyBank. All rights reserved.</p>
+    </div>
+    <nav class="footer-nav">
+      <ul class="footer-links">
+        <li><a href="index.html">Dashboard</a></li>
+        <li><a href="account-details.html">Accounts</a></li>
+        <li><a href="transfers.html">Transfers</a></li>
+        <li><a href="bill-payments.html">Pay Bills</a></li>
+        <li><a href="profile-settings.html">Profile</a></li>
+        <li><a href="customer-support.html">Support</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+
+<button class="support-fab" aria-label="Customer Support" onclick="location.href='customer-support.html'">
+  Chat
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>

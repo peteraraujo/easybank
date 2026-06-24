@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Statements - EasyBank</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="images/logo.svg" rel="icon" type="image/svg+xml">
+</head>
+<body>
+<header class="top-header">
+  <div class="logo-container">
+    <h1 class="logo-text"><a href="index.html">EasyBank</a></h1>
+  </div>
+  <button class="hamburger" aria-label="Menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+  <nav class="main-nav">
+    <ul class="nav-links">
+      <li><a href="index.html">Dashboard</a></li>
+      <li class="dropdown">
+        <a class="dropdown-toggle">Accounts &#9662;</a>
+        <ul class="dropdown-menu">
+          <li><a href="account-details.html">Checking & Savings</a></li>
+          <li><a href="business-accounts.html">Business Accounts</a></li>
+          <li><a href="statements.html" class="active">Statements</a></li>
+        </ul>
+      </li>
+      <li><a href="transfers.html">Transfers</a></li>
+      <li><a href="bill-payments.html">Pay Bills</a></li>
+      <li><a href="profile-settings.html">Profile</a></li>
+      <li><a href="login.html" class="btn-logout">Logout</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="dashboard-container">
+  <div class="back-navigation">
+    <a href="index.html" class="auth-link font-bold">&larr; Back to Dashboard</a>
+  </div>
+  <div class="page-header">
+    <h2>Account Statements</h2>
+    <p class="current-balance">View, download, and print your monthly statements.</p>
+  </div>
+
+  <section class="card filter-card">
+    <form class="advanced-filters" onsubmit="return false;">
+      <div class="form-group">
+        <label for="statementAccount">Select Account</label>
+        <select id="statementAccount" class="filter-input">
+          <option value="all">All Accounts</option>
+          <option value="retail-checking" selected>Retail Checking (•••• 4567)</option>
+          <option value="retail-savings">Retail Savings (•••• 8901)</option>
+          <option value="business-checking">Business Checking (•••• 2234)</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="statementYear">Select Year</label>
+        <select id="statementYear" class="filter-input">
+          <option value="2026" selected>2026</option>
+          <option value="2025">2025</option>
+          <option value="2024">2024</option>
+        </select>
+      </div>
+
+      <div class="filter-actions full-width">
+        <button type="submit" class="btn-primary">View Statements</button>
+      </div>
+    </form>
+  </section>
+
+  <section class="card">
+    <div class="history-header">
+      <h3>Available Statements <span class="results-count">(2026)</span></h3>
+      <button class="btn-outline" onclick="return false">Download All (ZIP)</button>
+    </div>
+
+    <div class="detailed-tx-list">
+      <div class="statement-item">
+        <div class="statement-info">
+          <h4 class="statement-title">October 2026 Statement</h4>
+          <p class="statement-meta">Retail Checking (•••• 4567) | Generated: Nov 1, 2026</p>
+        </div>
+        <div class="statement-actions">
+          <button class="btn-outline" onclick="return false">View PDF</button>
+          <button class="btn-primary" onclick="return false">Download</button>
+        </div>
+      </div>
+
+      <div class="statement-item">
+        <div class="statement-info">
+          <h4 class="statement-title">September 2026 Statement</h4>
+          <p class="statement-meta">Retail Checking (•••• 4567) | Generated: Oct 1, 2026</p>
+        </div>
+        <div class="statement-actions">
+          <button class="btn-outline" onclick="return false">View PDF</button>
+          <button class="btn-primary" onclick="return false">Download</button>
+        </div>
+      </div>
+
+      <div class="statement-item">
+        <div class="statement-info">
+          <h4 class="statement-title">August 2026 Statement</h4>
+          <p class="statement-meta">Retail Checking (•••• 4567) | Generated: Sep 1, 2026</p>
+        </div>
+        <div class="statement-actions">
+          <button class="btn-outline" onclick="return false">View PDF</button>
+          <button class="btn-primary" onclick="return false">Download</button>
+        </div>
+      </div>
+
+      <div class="statement-item">
+        <div class="statement-info">
+          <h4 class="statement-title">July 2026 Statement</h4>
+          <p class="statement-meta">Retail Checking (•••• 4567) | Generated: Aug 1, 2026</p>
+        </div>
+        <div class="statement-actions">
+          <button class="btn-outline" onclick="return false">View PDF</button>
+          <button class="btn-primary" onclick="return false">Download</button>
+        </div>
+      </div>
+
+      <div class="statement-item">
+        <div class="statement-info">
+          <h4 class="statement-title">June 2026 Statement</h4>
+          <p class="statement-meta">Retail Checking (•••• 4567) | Generated: Jul 1, 2026</p>
+        </div>
+        <div class="statement-actions">
+          <button class="btn-outline" onclick="return false">View PDF</button>
+          <button class="btn-primary" onclick="return false">Download</button>
+        </div>
+      </div>
+    </div>
+
+    <button class="btn-text" onclick="return false">Load Older Statements</button>
+  </section>
+</main>
+
+<footer class="main-footer">
+  <div class="footer-content">
+    <div class="footer-left">
+      <div class="logo-container">
+        <h1 class="logo-text"><a href="index.html">EasyBank</a></h1>
+      </div>
+      <p class="footer-copyright">&copy; 2026 EasyBank. All rights reserved.</p>
+    </div>
+    <nav class="footer-nav">
+      <ul class="footer-links">
+        <li><a href="index.html">Dashboard</a></li>
+        <li><a href="account-details.html">Accounts</a></li>
+        <li><a href="transfers.html">Transfers</a></li>
+        <li><a href="bill-payments.html">Pay Bills</a></li>
+        <li><a href="profile-settings.html">Profile</a></li>
+        <li><a href="customer-support.html">Support</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+
+<button class="support-fab" aria-label="Customer Support" onclick="location.href='customer-support.html'">
+  Chat
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>

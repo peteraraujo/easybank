@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Business Accounts - EasyBank</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="images/logo.svg" rel="icon" type="image/svg+xml">
+</head>
+<body>
+<header class="top-header">
+  <div class="logo-container">
+    <h1 class="logo-text"><a href="index.html">EasyBank</a></h1>
+  </div>
+  <button class="hamburger" aria-label="Menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+  <nav class="main-nav">
+    <ul class="nav-links">
+      <li><a href="index.html">Dashboard</a></li>
+      <li class="dropdown">
+        <a class="dropdown-toggle">Accounts &#9662;</a>
+        <ul class="dropdown-menu">
+          <li><a href="account-details.html">Checking & Savings</a></li>
+          <li><a href="business-accounts.html">Business Accounts</a></li>
+          <li><a href="statements.html">Statements</a></li>
+        </ul>
+      </li>
+      <li><a href="transfers.html">Transfers</a></li>
+      <li><a href="bill-payments.html">Pay Bills</a></li>
+      <li><a href="profile-settings.html">Profile</a></li>
+      <li><a href="login.html" class="btn-logout">Logout</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="dashboard-container">
+  <div class="back-navigation">
+    <a href="index.html" class="auth-link font-bold">&larr; Back to Dashboard</a>
+  </div>
+
+  <section class="card account-header-card">
+    <div class="account-header-top">
+      <div class="account-title-area">
+        <h2>Business Checking</h2>
+        <p>Account: •••• 2234</p>
+        <p>Routing: •••••••89</p>
+      </div>
+      <div class="account-balance-area">
+        <p>Available Balance</p>
+        <h1>$34,100.25</h1>
+        <span class="current-balance">Current Balance: $34,100.25</span>
+      </div>
+    </div>
+    <div class="account-actions-row">
+      <button class="btn-primary" onclick="location.href='transfers.html'">Transfer Funds</button>
+      <button class="btn-secondary" onclick="location.href='bill-payments.html'">Pay Bills</button>
+      <button class="btn-outline" onclick="return false">Download Statement</button>
+    </div>
+  </section>
+
+  <section class="card transaction-history-full">
+    <div class="history-header">
+      <h3>Transaction History</h3>
+      <div class="search-filters">
+        <input type="text" class="filter-input" placeholder="Search transactions...">
+        <input type="date" class="filter-input">
+        <select class="filter-input">
+          <option value="all">All Transactions</option>
+          <option value="credits">Credits Only</option>
+          <option value="debits">Debits Only</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="detailed-tx-list">
+      <div class="detailed-tx-item">
+        <div class="detailed-tx-date">Oct 20, 2026</div>
+        <div class="detailed-tx-info">
+          <h4>Office Supplies Co.</h4>
+          <p>Equipment</p>
+        </div>
+        <div class="detailed-tx-amounts">
+          <span class="tx-amount negative">-$342.15</span>
+          <span class="running-balance">Bal: $34,100.25</span>
+        </div>
+      </div>
+      <div class="detailed-tx-item">
+        <div class="detailed-tx-date">Oct 18, 2026</div>
+        <div class="detailed-tx-info">
+          <h4>Client Payment - Innovate Corp</h4>
+          <p>Invoice #1024</p>
+        </div>
+        <div class="detailed-tx-amounts">
+          <span class="tx-amount positive">+$5,200.00</span>
+          <span class="running-balance">Bal: $34,442.40</span>
+        </div>
+      </div>
+      <div class="detailed-tx-item">
+        <div class="detailed-tx-date">Oct 15, 2026</div>
+        <div class="detailed-tx-info">
+          <h4>Software Subscription - Cloud Inc.</h4>
+          <p>Monthly Subscription</p>
+        </div>
+        <div class="detailed-tx-amounts">
+          <span class="tx-amount negative">-$150.00</span>
+          <span class="running-balance">Bal: $29,242.40</span>
+        </div>
+      </div>
+    </div>
+
+    <button class="btn-text" onclick="return false">Load More Transactions</button>
+  </section>
+</main>
+
+<footer class="main-footer">
+  <div class="footer-content">
+    <div class="footer-left">
+      <div class="logo-container">
+        <h1 class="logo-text"><a href="index.html">EasyBank</a></h1>
+      </div>
+      <p class="footer-copyright">&copy; 2026 EasyBank. All rights reserved.</p>
+    </div>
+    <nav class="footer-nav">
+      <ul class="footer-links">
+        <li><a href="index.html">Dashboard</a></li>
+        <li><a href="account-details.html">Accounts</a></li>
+        <li><a href="transfers.html">Transfers</a></li>
+        <li><a href="bill-payments.html">Pay Bills</a></li>
+        <li><a href="profile-settings.html">Profile</a></li>
+        <li><a href="customer-support.html">Support</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+<button class="support-fab" aria-label="Customer Support" onclick="location.href='customer-support.html'">
+  Chat
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
